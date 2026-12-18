@@ -64,15 +64,15 @@ title="DEPRECATION NOTICE"
 
 # shellcheck disable=SC2154
 text="<p>Support Status of this Major Version: <b>Deprecated!</b>
-<br />
-<br />Major release version <u><code>${derivative_major_release_version}</code></u> has been deprecated.
-<br />
-<br />No more security support will be provided.
-<br />
-<br /><b>A Release Upgrade is strongly recommended!</u></b>
-<br />
-<br />${PROJECT_HOMEPAGE}/wiki/Stay_Tuned
-<br />${PROJECT_HOMEPAGE}/wiki/Release_Upgrade
+<br>
+<br>Major release version <u><code>${derivative_major_release_version}</code></u> has been deprecated.
+<br>
+<br>No more security support will be provided.
+<br>
+<br><b>A Release Upgrade is strongly recommended!</u></b>
+<br>
+<br>${PROJECT_HOMEPAGE}/wiki/Stay_Tuned
+<br>${PROJECT_HOMEPAGE}/wiki/Release_Upgrade
 </p>"
 
 stripped_text="$(sanitize-string -- nolimit "${text}")"
